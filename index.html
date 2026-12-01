@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دعوة زفاف — يوسف وليلى</title>
+<meta name="description" content="دعوة زفاف إلكترونية — يوسف وليلى، الجمعة ١٨ يونيو ٢٠٢٧، قاعة اللؤلؤة، القاهرة. عدّ تنازلي وتأكيد حضور.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== الشاشة الافتتاحية: المظروف ===== -->
+<div class="intro" id="intro" role="dialog" aria-label="افتتاحية الدعوة">
+  <div class="intro-inner">
+    <p class="intro-kicker">وصلتكم دعوة</p>
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="env-back"></div>
+      <div class="env-card">
+        <span class="env-card-names">يوسف <i>&amp;</i> ليلى</span>
+        <span class="env-card-date">١٨ · ٠٦ · ٢٠٢٧</span>
+      </div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <button class="seal" id="sealBtn" type="button" aria-label="افتح الدعوة">
+        <span>ي</span><span class="seal-amp">&amp;</span><span>ل</span>
+      </button>
+    </div>
+    <p class="intro-guest" id="introGuest" hidden>دعوة خاصة إلى: <b id="introGuestName"></b></p>
+    <button class="btn btn-gold intro-open" id="openBtn" type="button">افتح الدعوة</button>
+    <p class="intro-hint">بالضغط على الختم أو الزر تُفتح الدعوة وتبدأ الموسيقى</p>
+  </div>
+</div>
+
+<!-- زر الموسيقى -->
+<button class="music-btn" id="musicBtn" type="button" aria-label="تشغيل أو إيقاف الموسيقى" aria-pressed="false">
+  <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+</button>
+<audio id="bgMusic" src="assets/audio/music.mp3" loop preload="none"></audio>
+
+<main id="top">
+
+  <!-- ===== البطل ===== -->
+  <section class="hero">
+    <div class="hero-photo" aria-hidden="true"></div>
+    <div class="frame">
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <p class="basmala">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <p class="verse">﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً﴾</p>
+      <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+      <p class="hero-kicker">نتشرف بدعوتكم لحضور حفل زفاف</p>
+      <h1 class="names"><span>يوسف</span><em class="amp">&amp;</em><span>ليلى</span></h1>
+      <p class="hero-guest" id="heroGuest" hidden>دعوة خاصة إلى: <b id="heroGuestName"></b></p>
+      <p class="hero-date">الجمعة ١٨ يونيو ٢٠٢٧ &nbsp;·&nbsp; الساعة ٧ مساءً</p>
+      <p class="hero-place">قاعة اللؤلؤة — القاهرة</p>
+
+      <div class="countdown" id="countdown" aria-label="العد التنازلي لموعد الحفل">
+        <div class="cd-box"><b id="cdD">٠٠</b><span>يوم</span></div>
+        <div class="cd-box"><b id="cdH">٠٠</b><span>ساعة</span></div>
+        <div class="cd-box"><b id="cdM">٠٠</b><span>دقيقة</span></div>
+        <div class="cd-box"><b id="cdS">٠٠</b><span>ثانية</span></div>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#rsvp">تأكيد الحضور</a>
+        <a class="btn btn-line" href="#details">تفاصيل الحفل</a>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#details" aria-label="مرر للأسفل"><span></span></a>
+  </section>
+
+  <!-- ===== تفاصيل الحفل ===== -->
+  <section class="section" id="details">
+    <div class="wrap">
+      <p class="sec-kicker reveal">التفاصيل</p>
+      <h2 class="sec-title reveal">متى وأين؟</h2>
+      <div class="ornament reveal" aria-hidden="true"><span></span><i></i><span></span></div>
+
+      <div class="detail-grid">
+        <article class="d-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+          <h3>التاريخ والوقت</h3>
+          <p>الجمعة ١٨ يونيو ٢٠٢٧</p>
+          <p class="dim">الاستقبال من ٦:٣٠ مساءً، والزفة ٧:٠٠</p>
+        </article>
+        <article class="d-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <h3>القاعة</h3>
+          <p>قاعة اللؤلؤة — فندق النيل جراند</p>
+          <p class="dim">كورنيش النيل، جاردن سيتي، القاهرة</p>
+        </article>
+        <article class="d-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg>
+          <h3>ملابس الحفل</h3>
+          <p>سهرة رسمية</p>
+          <p class="dim">بدلات للرجال وفساتين سهرة للسيدات</p>
+        </article>
+      </div>
+
+      <div class="map-box reveal">
+        <div class="map-wrap">
+          <div class="map-fallback" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <p>قاعة اللؤلؤة — كورنيش النيل، جاردن سيتي، القاهرة</p>
+          </div>
+          <iframe title="خريطة موقع القاعة" loading="lazy" src="https://maps.google.com/maps?q=Garden%20City%20Cairo&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+        <div class="map-actions">
+          <a class="btn btn-gold" id="dirBtn" href="https://www.google.com/maps/search/?api=1&query=Garden+City+Cairo" target="_blank" rel="noopener">الاتجاهات عبر خرائط جوجل</a>
+          <button class="btn btn-line" id="calBtn" type="button">أضف الموعد إلى تقويمك</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== قصتنا ===== -->
+  <section class="section alt" id="story">
+    <div class="wrap">
+      <p class="sec-kicker reveal">قصتنا</p>
+      <h2 class="sec-title reveal">ثلاث محطات إلى اليوم المنتظر</h2>
+      <div class="ornament reveal" aria-hidden="true"><span></span><i></i><span></span></div>
+
+      <article class="chapter reveal">
+        <figure><img src="assets/images/hands.jpg" alt="يدا العروسين فوق باقة ورد" loading="lazy"></figure>
+        <div class="chapter-txt">
+          <span class="ch-num">٠١</span>
+          <h3>أول لقاء</h3>
+          <p>تقاطعت طرقنا في مناسبة عائلية لم يخطط لها أحدنا، وطال الحديث أكثر مما توقعنا. من يومها صار لكل منا سبب جديد ليتفقد هاتفه ويبتسم.</p>
+        </div>
+      </article>
+
+      <article class="chapter flip reveal">
+        <figure><img src="assets/images/rings.jpg" alt="خاتما الزفاف الذهبيان" loading="lazy"></figure>
+        <div class="chapter-txt">
+          <span class="ch-num">٠٢</span>
+          <h3>الخطوة الرسمية</h3>
+          <p>لم يتردد يوسف طويلًا؛ فبعد اللقاء الأول قرر أن يأخذ الخطوة الجادة ويطرق باب البيت. تقدّم لأهل ليلى رسميًا، وبدأت فترة تعارف في حضور الأهل اطمأنت فيها القلوب، وانتهت بقراءة الفاتحة والاتفاق على يوم يجمع كل من نحب.</p>
+        </div>
+      </article>
+
+      <article class="chapter reveal">
+        <figure><img src="assets/images/aisle.jpg" alt="ممر القاعة مزيّن بالورود" loading="lazy"></figure>
+        <div class="chapter-txt">
+          <span class="ch-num">٠٣</span>
+          <h3>اليوم المنتظر</h3>
+          <p>والآن لم يتبقَّ إلا أن تشاركونا الفرحة. وجودكم هو أجمل هدايا هذا اليوم، ونتطلع أن نراكم جميعًا على ممر الورود نفسه.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== برنامج اليوم ===== -->
+  <section class="section" id="program">
+    <div class="wrap narrow">
+      <p class="sec-kicker reveal">برنامج اليوم</p>
+      <h2 class="sec-title reveal">ترتيب فقرات الحفل</h2>
+      <div class="ornament reveal" aria-hidden="true"><span></span><i></i><span></span></div>
+
+      <ol class="timeline">
+        <li class="reveal"><time>٦:٣٠ م</time><div><h3>استقبال الضيوف</h3><p>مشروبات ترحيبية والتقاط الصور عند مدخل القاعة.</p></div></li>
+        <li class="reveal"><time>٧:٠٠ م</time><div><h3>الزفة</h3><p>دخول العروسين إلى القاعة وسط الأهل والأصدقاء.</p></div></li>
+        <li class="reveal"><time>٧:٣٠ م</time><div><h3>الرقصة الأولى وكلمة الأهل</h3><p>رقصة العروسين الأولى وكلمات قصيرة من الأهل.</p></div></li>
+        <li class="reveal"><time>٨:٠٠ م</time><div><h3>العشاء</h3><p>بوفيه العشاء الرئيسي والحلويات الشرقية والغربية.</p></div></li>
+        <li class="reveal"><time>٩:٣٠ م</time><div><h3>تقطيع الكعكة والاحتفال</h3><p>كعكة الزفاف ثم فقرة موسيقية مفتوحة حتى نهاية السهرة.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== معرض الصور ===== -->
+  <section class="section alt" id="gallery">
+    <div class="wrap">
+      <p class="sec-kicker reveal">المعرض</p>
+      <h2 class="sec-title reveal">لمحات من أجواء يومنا</h2>
+      <div class="ornament reveal" aria-hidden="true"><span></span><i></i><span></span></div>
+
+      <div class="gallery reveal">
+        <button type="button" class="g-item" data-full="assets/images/aisle.jpg"><img src="assets/images/aisle.jpg" alt="ممر القاعة والورود" loading="lazy"></button>
+        <button type="button" class="g-item" data-full="assets/images/gazebo.jpg"><img src="assets/images/gazebo.jpg" alt="ركن الحفل في الحديقة" loading="lazy"></button>
+        <button type="button" class="g-item" data-full="assets/images/table.jpg"><img src="assets/images/table.jpg" alt="طاولة العشاء المزينة" loading="lazy"></button>
+        <button type="button" class="g-item" data-full="assets/images/chairs.jpg"><img src="assets/images/chairs.jpg" alt="كرسيا العروسين على العشب" loading="lazy"></button>
+        <button type="button" class="g-item" data-full="assets/images/rings.jpg"><img src="assets/images/rings.jpg" alt="خاتما الزفاف" loading="lazy"></button>
+        <button type="button" class="g-item" data-full="assets/images/hands.jpg"><img src="assets/images/hands.jpg" alt="يدا العروسين والباقة" loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== تأكيد الحضور ===== -->
+  <section class="section" id="rsvp">
+    <div class="wrap narrow">
+      <p class="sec-kicker reveal">تأكيد الحضور</p>
+      <h2 class="sec-title reveal">يسعدنا ردّكم قبل ١ يونيو</h2>
+      <div class="ornament reveal" aria-hidden="true"><span></span><i></i><span></span></div>
+
+      <form class="rsvp-card reveal" id="rsvpForm" novalidate>
+        <label class="fld">
+          <span>الاسم بالكامل</span>
+          <input type="text" id="fName" autocomplete="name" placeholder="مثال: سارة أحمد">
+          <small class="err" id="eName">من فضلك اكتب الاسم.</small>
+        </label>
+        <label class="fld">
+          <span>رقم الهاتف (اختياري)</span>
+          <input type="tel" id="fPhone" autocomplete="tel" placeholder="01xxxxxxxxx">
+        </label>
+        <fieldset class="fld">
+          <legend>هل ستحضر؟</legend>
+          <div class="radio-row">
+            <label class="radio"><input type="radio" name="attend" value="سأحضر بإذن الله" checked><span>سأحضر بإذن الله</span></label>
+            <label class="radio"><input type="radio" name="attend" value="أعتذر عن الحضور"><span>أعتذر عن الحضور</span></label>
+          </div>
+        </fieldset>
+        <label class="fld" id="companionsFld">
+          <span>عدد المرافقين</span>
+          <select id="fComp">
+            <option value="0">بدون مرافقين</option>
+            <option value="1">مرافق واحد</option>
+            <option value="2">مرافقان</option>
+            <option value="3">٣ مرافقين</option>
+            <option value="4">٤ مرافقين</option>
+            <option value="5">٥ مرافقين</option>
+          </select>
+        </label>
+        <label class="fld">
+          <span>تهنئة أو ملحوظة (اختياري)</span>
+          <textarea id="fMsg" rows="3" placeholder="اكتب تهنئتك للعروسين…"></textarea>
+        </label>
+        <button class="btn btn-gold big" type="submit">إرسال الرد</button>
+        <p class="form-note">عند الإرسال تُحفظ نسخة من ردك في هذا المتصفح، ويُفتح واتساب لإتمام إرسال الرد إلى العروسين مباشرة.</p>
+        <div class="rsvp-done" id="rsvpDone" hidden>
+          <h3>شكرًا لك، تم تجهيز ردك</h3>
+          <p id="doneTxt"></p>
+          <div class="done-actions">
+            <a class="btn btn-gold" id="waSend" href="#" target="_blank" rel="noopener">إتمام الإرسال عبر واتساب</a>
+            <button class="btn btn-line" id="editBtn" type="button">تعديل الرد</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="share-row reveal">
+        <p>وصلتك الدعوة من صديق؟ شاركها مع من تحب:</p>
+        <button class="btn btn-line" id="shareBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.6-1-3.9-1.6-6.4-5.5-6.6-5.8-.2-.3-1.6-2.1-1.6-4s.8-2.9 1.1-3.3c.3-.4.7-.5.9-.5h.7c.2 0 .5 0 .8.6l1 2.4c.1.2.1.5 0 .7l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.3 1.1c.3.2.5.3.6.5 0 .1 0 .7-.2 1.2Z"/></svg>
+          مشاركة الدعوة عبر واتساب
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== الختام ===== -->
+  <footer class="footer">
+    <p class="foot-mono" aria-hidden="true">ي <i>&amp;</i> ل</p>
+    <p class="foot-names">يوسف وليلى</p>
+    <p class="foot-line">ننتظركم بكل حب — حضوركم يكمّل فرحتنا</p>
+    <p class="foot-credit">صفحة نموذجية للعرض ضمن أعمال <a href="https://www.linkedin.com/in/zaynab-aboutwylah-b71a79314" target="_blank" rel="noopener">زينب أبو طويلة</a> — الأسماء والبيانات قابلة للتبديل من ملف الإعدادات.</p>
+  </footer>
+</main>
+
+<!-- عارض الصور -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-label="عارض الصور">
+  <button class="lb-close" id="lbClose" type="button" aria-label="إغلاق">×</button>
+  <button class="lb-nav prev" id="lbPrev" type="button" aria-label="السابق">‹</button>
+  <img id="lbImg" src="" alt="صورة مكبرة من المعرض">
+  <button class="lb-nav next" id="lbNext" type="button" aria-label="التالي">›</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
